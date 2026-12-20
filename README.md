@@ -89,23 +89,6 @@ Architecture decisions, PR/code review, mentoring, product ownership, incident a
 
 </details>
 
-## Selected work
-
-<table>
-<tr>
-<td width="50%" valign="top"><a href="https://github.com/BMVBrun0/BMVBrun0.github.io"><img src="./assets/projects/portfolio.svg" alt="Portfolio and Open Source Template" width="100%"></a></td>
-<td width="50%" valign="top"><a href="https://github.com/BMVBrun0/MediaForge"><img src="./assets/projects/mediaforge.svg" alt="MediaForge" width="100%"></a></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://github.com/BMVBrun0/PocketLinksApp"><img src="./assets/projects/pocket-app.svg" alt="Pocket Links App" width="100%"></a></td>
-<td width="50%" valign="top"><a href="https://github.com/BMVBrun0/PocketLinksWeb"><img src="./assets/projects/pocket-web.svg" alt="Pocket Links Web" width="100%"></a></td>
-</tr>
-</table>
-
-<p align="center">
-  <a href="https://bmvbrun0.github.io/library.html"><strong>More authored products, screenshots and technical context</strong></a>
-</p>
-
 ## GitHub activity
 
 <picture>
